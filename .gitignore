@@ -1,0 +1,11 @@
+node_modules/
+android-tools/
+*.p12
+*.jks
+*.keystore
+*.pem
+.env
+.env.*
+.DS_Store
+*.log
+planner/dist/
