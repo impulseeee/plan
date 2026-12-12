@@ -2,14 +2,16 @@
 
 用日历安排学习、工作和生活，勾选完成后就能看到当天进度。想留出一段不受打扰的时间，可以选中计划开始专注，结束后回看记录。
 
-[下载 Android 版](https://github.com/impulseeee/plan/releases/download/v1.0.0/shiguang.apk)　·　[版本说明与校验文件](https://github.com/impulseeee/plan/releases/tag/v1.0.0)
+[安装指南](https://impulseeee.github.io/plan/install/)　·　[下载 Android 版](https://impulseeee.github.io/plan/downloads/shiguang.apk)　·　[版本说明与校验文件](https://github.com/impulseeee/plan/releases/tag/v1.0.0)　·　[打开网页版](https://impulseeee.github.io/plan/)
 
 <img src="./preview.png" alt="拾光的周历、今日计划和专注计时" width="860">
 
 ## 手机安装
 
-- **安卓手机**。使用 Android 8.0 或以上版本，建议先更新系统 WebView。打开上方下载链接，下载完成后点击 `shiguang.apk`，按照系统提示安装。首次使用时可在右上角铃铛中开启系统通知。
+<a href="https://impulseeee.github.io/plan/install/"><img src="./docs/install/qr.png" width="152" alt="扫描二维码，在手机打开安装页"></a>
 
+- **安卓手机**。使用 Android 8.0 或以上版本，建议先更新系统 WebView。打开上方下载链接，下载完成后点击 `shiguang.apk`，按照系统提示安装。首次使用时可在右上角铃铛中开启系统通知。
+- **iPhone**。用 Safari 打开[网页版](https://impulseeee.github.io/plan/)，点击「分享」，选择「添加到主屏幕」。首次加载需联网。安卓用户也可以通过 Chrome 的「安装应用」或「添加到主屏幕」使用网页版。
 
 ## 快速上手
 
@@ -25,5 +27,7 @@
 - [网页源码与构建指南](planner/README.md)
 - [Android 源码与安装包构建指南](android/README.md)
 - [第三方许可](planner/THIRD-PARTY-NOTICES.txt)
+
+GitHub Pages 从 `gh-pages` 分支的根目录发布。仓库中的 `docs/` 保留了本站的静态文件和下载目录。
 
 安装包的签名和资源完整性已通过检查。安卓真机安装、锁屏提醒尚待验证。
